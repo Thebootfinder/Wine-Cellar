@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#5a1622" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="Cave" />
+  <title>Ma Cave</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="icon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <button class="icon-btn" id="back-btn" aria-label="Retour" hidden>‹</button>
+    <h1 id="title">Ma Cave</h1>
+    <button class="icon-btn" id="action-btn" aria-label="Action" hidden></button>
+  </header>
+
+  <div id="move-banner" class="move-banner" hidden>
+    <span id="move-text">Touchez l'emplacement de destination</span>
+    <button id="move-cancel" class="btn small ghost-light">Annuler</button>
+  </div>
+
+  <main id="view"></main>
+
+  <nav class="tabbar">
+    <button data-tab="caves" class="active"><span>🍷</span>Caves</button>
+    <button data-tab="stock"><span>🔎</span>Stock</button>
+    <button data-tab="history"><span>📜</span>Historique</button>
+    <button data-tab="settings"><span>⚙️</span>Réglages</button>
+  </nav>
+
+  <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+  <section id="sheet" class="sheet" hidden role="dialog" aria-modal="true"></section>
+  <div id="toast" class="toast" hidden></div>
+
+  <script src="carnet.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
