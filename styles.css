@@ -221,3 +221,37 @@ main { padding: 14px 12px 24px; max-width: 760px; margin: 0 auto; }
 }
 .toast[hidden] { display: none; }
 .toast button { background: none; border: 0; color: #f4c56b; font-weight: 700; }
+
+/* ---------- Sauvegarde ---------- */
+.backup-reminder { display: flex; align-items: center; gap: 12px; background: #fff6e0; border: 1px solid #f0d58c; }
+.backup-reminder .grow { flex: 1; min-width: 0; }
+
+/* ---------- Repérage dans la grille ---------- */
+.spot-bar { display: flex; gap: 8px; align-items: center; margin: 0 0 12px; }
+.spot-bar .search { flex: 1; padding: 9px 12px; font-size: 15px; }
+.spot-bar .search.no-hit { border-color: #b3261e; }
+.spot-info { display: flex; align-items: center; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); margin: -4px 4px 10px; }
+.spotting .slot.spot-dim { opacity: .22; }
+.spotting .slot.spot-hit .bottle { outline: 3px solid #f4b400; outline-offset: 2px; animation: pulse 1.2s ease-in-out 2; }
+@keyframes pulse { 50% { outline-offset: 5px; } }
+.chip.warn { border-color: #e2b23c; }
+.chip.warn.on { background: #a86b00; border-color: #a86b00; }
+
+/* ---------- Formulaire : vérification, photo ---------- */
+.check { display: flex; gap: 8px; align-items: center; font-size: 14px; margin: -4px 0 12px; color: #7a5200; }
+.check input { width: 20px; height: 20px; }
+.photo-row { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.photo-row label.btn { display: inline-flex; gap: 4px; align-items: center; }
+.label-photo { display: block; max-width: 100%; max-height: 220px; border-radius: 10px; margin: 4px 0 8px; object-fit: contain; background: var(--bg); }
+.label-photo.big { max-height: none; }
+.label-photo.small { width: 64px; height: 64px; max-height: 64px; object-fit: cover; margin: 0; }
+.label-photo[hidden] { display: none; }
+
+/* ---------- Statistiques ---------- */
+.stats-card summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: baseline; gap: 8px; }
+.stats-card summary::-webkit-details-marker { display: none; }
+.bar-row { display: flex; align-items: center; gap: 10px; font-size: 14px; padding: 3px 4px; }
+.bar-row > span:first-child { min-width: 42px; }
+.bar-row .grow { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bar { flex: 1; height: 10px; background: var(--bg); border-radius: 6px; overflow: hidden; }
+.bar i { display: block; height: 100%; background: var(--wine-2); border-radius: 6px; }
