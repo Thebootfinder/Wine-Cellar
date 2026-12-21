@@ -1,6 +1,7 @@
 // Cache hors connexion : réseau d'abord, cache en secours.
-const CACHE = 'ma-cave-v1';
-const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'carnet.js', 'manifest.webmanifest', 'icon.svg'];
+const CACHE = 'ma-cave-v2';
+const FILES = ['./', 'index.html', 'styles.css', 'app.js', 'carnet.js', 'manifest.webmanifest', 'icon.svg',
+  'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png', 'icons/apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(FILES)).then(() => self.skipWaiting()));
